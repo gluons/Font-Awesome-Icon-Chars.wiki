@@ -1,5 +1,5 @@
 # Usage
-You get icon character list easily.
+You can get icon character list easily.
 ```javascript
 var _ = require('lodash');
 var faIconChars = require('font-awesome-icon-chars');
