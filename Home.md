@@ -4,7 +4,7 @@ You can get icon character list easily.
 var _ = require('lodash');
 var faIconChars = require('font-awesome-icon-chars');
 
-var icons = faIconChars().icons // You will all icon character list as JSON.
+var icons = faIconChars().icons // You will get all icon character list as JSON.
 var faGlass = _.find(icons, ['id', 'glass']); // { id: 'glass', unicode: 'f000' }
 console.log(faGlass.id); // glass
 console.log(faGlass.unicode); // f000
