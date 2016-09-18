@@ -13,3 +13,5 @@ If you want to parse unicode string code to **real unicode character**, you can 
 ```javascript
 let faGlassChar = String.fromCharCode(parseInt('0x' + faGlass.unicode, 16)); //  == '\uf000'
 ```
+
+[Try it](https://runkit.com/illuminator/font-awesome-icon-chars-sample)
